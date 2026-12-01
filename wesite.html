@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bean & Brew | Coffee Shop</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fffaf2;color:#382419}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 8%;background:#fffaf2}
+.logo{font-size:25px;font-weight:bold;color:#6f4228}
+nav a{color:#382419;text-decoration:none;margin-left:22px}
+.hero{min-height:80vh;display:flex;align-items:center;justify-content:space-between;padding:60px 8%;gap:35px}
+.hero-text{max-width:520px}
+.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.1;margin-bottom:22px}
+.hero h1 span{color:#a66b42}
+.hero p{font-size:17px;line-height:1.8;color:#725b4c;margin-bottom:28px}
+.btn{display:inline-block;background:#6f4228;color:white;padding:15px 25px;border-radius:30px;text-decoration:none}
+.coffee{width:42%;max-width:430px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:#ead6bd;border-radius:50%;font-size:150px;box-shadow:0 20px 50px #6f422822}
+section{padding:65px 8%;text-align:center}
+h2{font-size:36px;margin-bottom:15px}
+.subtitle{color:#806b5c;margin-bottom:35px}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.item{padding:30px 18px;background:white;border-radius:18px;box-shadow:0 8px 25px #3824190d}
+.item .emoji{font-size:52px;margin-bottom:15px}
+.item h3{margin-bottom:12px}
+.price{color:#a66b42;font-weight:bold;margin-top:12px}
+.about{background:#f0e1cf}
+.about p{max-width:650px;margin:15px auto;line-height:1.8;color:#725b4c}
+.contact p{margin:12px}
+footer{background:#382419;color:#fffaf2;text-align:center;padding:25px}
+@media(max-width:700px){
+ header{padding:20px 5%;flex-wrap:wrap;gap:16px}
+ nav a{margin-left:10px;font-size:13px}
+ .hero{flex-direction:column;text-align:center;padding:50px 7%}
+ .coffee{width:75%;font-size:110px}
+ .menu{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">☕ Bean & Brew</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Your Daily Dose of <span>Happiness.</span></h1>
+    <p>Freshly brewed coffee, rich flavours, and cozy moments. Start your day with a perfect cup of happiness.</p>
+    <a class="btn" href="#menu">Explore Our Menu ☕</a>
+  </div>
+  <div class="coffee">☕</div>
+</section>
+
+<section id="menu">
+  <h2>Our Special Menu</h2>
+  <p class="subtitle">Made with love, served with warmth.</p>
+  <div class="menu">
+    <div class="item">
+      <div class="emoji">☕</div>
+      <h3>Classic Espresso</h3>
+      <p>Bold, rich and full of flavour.</p>
+      <div class="price">Rs. 5</div>
+    </div>
+    <div class="item">
+      <div class="emoji">🥛</div>
+      <h3>Creamy Latte</h3>
+      <p>Smooth coffee with silky milk.</p>
+      <div class="price">Rs.10</div>
+    </div>
+    <div class="item">
+      <div class="emoji">🍫</div>
+      <h3>Mocha Delight</h3>
+      <p>A delicious blend of coffee and chocolate.</p>
+      <div class="price">Rs. 20</div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>Our Coffee Story</h2>
+  <p>At Bean & Brew, every cup tells a story. We believe great coffee brings people together. That's why we focus on wonderful flavours, fresh brews, and a welcoming atmosphere.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Come Say GOOD BY!</h2>
+  <p>📍 Your favourite neighbourhood coffee spot</p>
+  <p>📧 subhankhan@gmail.com</p>
+  <p>☕ Good coffee. SUBHAN KHAN COFEE BRAND.</p>
+  <a class="btn" href="mailto:hello@beanandbrew.com">Contact Us</a>
+</section>
+</main>
+
+<footer>
+  © 2026 subhan khan | Made with ☕ and Together
+</footer>
+</body>
+</html>
